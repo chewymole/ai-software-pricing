@@ -75,7 +75,7 @@
     "slug": "amplemarket",
     "name": "Amplemarket",
     "model": "paid",
-    "listed_price": "$600/mo",
+    "listed_price": "$600/mo (annual term, 2 users)",
     "vendor_url": "https://www.amplemarket.com/pricing",
     "review_url": "https://bestaipacks.com/tool/amplemarket-review"
   },
@@ -883,7 +883,7 @@
     "slug": "top-producer",
     "name": "Top Producer",
     "model": "paid",
-    "listed_price": "$179/mo",
+    "listed_price": "$179/user/mo",
     "vendor_url": "https://www.topproducer.com/pricing",
     "review_url": "https://bestaipacks.com/tool/top-producer-review"
   },
