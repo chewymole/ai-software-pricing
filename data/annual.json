@@ -1,0 +1,236 @@
+[
+  {
+    "slug": "agencyzoom",
+    "name": "AgencyZoom",
+    "unit": "plan",
+    "monthly_usd_cents": 14900,
+    "annual_usd_cents": 143040,
+    "checked": "2026-12-14",
+    "source": "https://app.agencyzoom.com/signup"
+  },
+  {
+    "slug": "my-ai-front-desk",
+    "name": "My AI Front Desk",
+    "unit": "plan",
+    "monthly_usd_cents": 9900,
+    "annual_usd_cents": 94800,
+    "checked": "2026-12-14",
+    "source": "https://www.myaifrontdesk.com/?authuser=0"
+  },
+  {
+    "slug": "herohunt-ai",
+    "name": "HeroHunt.ai",
+    "unit": "plan",
+    "monthly_usd_cents": 9900,
+    "annual_usd_cents": 99000,
+    "checked": "2026-12-14",
+    "source": "https://www.herohunt.ai/plans/"
+  },
+  {
+    "slug": "wegic",
+    "name": "Wegic",
+    "unit": "plan",
+    "monthly_usd_cents": 3990,
+    "annual_usd_cents": 28680,
+    "checked": "2026-12-14",
+    "source": "https://wegic.ai/pricing"
+  },
+  {
+    "slug": "riverside",
+    "name": "Riverside",
+    "unit": "plan",
+    "monthly_usd_cents": 3500,
+    "annual_usd_cents": 28800,
+    "checked": "2026-12-14",
+    "source": "https://riverside.fm/pricing"
+  },
+  {
+    "slug": "castmagic",
+    "name": "Castmagic",
+    "unit": "plan",
+    "monthly_usd_cents": 2900,
+    "annual_usd_cents": 23900,
+    "checked": "2026-12-14",
+    "source": "https://www.castmagic.io/pricing"
+  },
+  {
+    "slug": "otter-ai",
+    "name": "Otter.ai (US App Store)",
+    "unit": "seat",
+    "monthly_usd_cents": 1699,
+    "annual_usd_cents": 9999,
+    "checked": "2026-12-14",
+    "source": "https://apps.apple.com/us/app/otter-transcribe-voice-notes/id1276437113"
+  },
+  {
+    "slug": "foxit",
+    "name": "Foxit PDF Editor",
+    "unit": "seat",
+    "monthly_usd_cents": 1699,
+    "annual_usd_cents": 12999,
+    "checked": "2026-12-14",
+    "source": "https://www.foxit.com/pdf-editor/pricing/"
+  },
+  {
+    "slug": "geoecho",
+    "name": "GeoEcho",
+    "unit": "plan",
+    "monthly_usd_cents": 2900,
+    "annual_usd_cents": 27600,
+    "checked": "2026-12-14",
+    "source": "https://geoecho.ai/pricing"
+  },
+  {
+    "slug": "laxis",
+    "name": "Laxis",
+    "unit": "plan",
+    "monthly_usd_cents": 1599,
+    "annual_usd_cents": 11988,
+    "checked": "2026-12-14",
+    "source": "https://help.laxis.com/billing/"
+  },
+  {
+    "slug": "copy-ai",
+    "name": "Copy.ai",
+    "unit": "plan",
+    "monthly_usd_cents": 2900,
+    "annual_usd_cents": 28800,
+    "checked": "2026-12-14",
+    "source": "https://www.copy.ai/pricing"
+  },
+  {
+    "slug": "learnworlds",
+    "name": "LearnWorlds",
+    "unit": "plan",
+    "monthly_usd_cents": 4900,
+    "annual_usd_cents": 52800,
+    "checked": "2026-12-14",
+    "source": "https://www.learnworlds.com/compare/learnworlds-vs-learndash/"
+  },
+  {
+    "slug": "smallpdf",
+    "name": "Smallpdf",
+    "unit": "plan",
+    "monthly_usd_cents": 1500,
+    "annual_usd_cents": 12000,
+    "checked": "2026-12-14",
+    "source": "https://smallpdf.com/pricing"
+  },
+  {
+    "slug": "sunsama",
+    "name": "Sunsama",
+    "unit": "seat",
+    "monthly_usd_cents": 2200,
+    "annual_usd_cents": 20400,
+    "checked": "2026-12-14",
+    "source": "https://help.sunsama.com/docs/billing/overview/"
+  },
+  {
+    "slug": "synthesia",
+    "name": "Synthesia",
+    "unit": "plan",
+    "monthly_usd_cents": 1900,
+    "annual_usd_cents": 16800,
+    "checked": "2026-12-14",
+    "source": "https://www.synthesia.io/pricing"
+  },
+  {
+    "slug": "alura",
+    "name": "Alura",
+    "unit": "plan",
+    "monthly_usd_cents": 1199,
+    "annual_usd_cents": 9588,
+    "checked": "2026-12-14",
+    "source": "https://www.alura.io/pricing"
+  },
+  {
+    "slug": "socialecho",
+    "name": "SocialEcho",
+    "unit": "plan",
+    "monthly_usd_cents": 1875,
+    "annual_usd_cents": 18000,
+    "checked": "2026-12-14",
+    "source": "https://www.socialecho.net/pricing"
+  },
+  {
+    "slug": "claude",
+    "name": "Claude",
+    "unit": "plan",
+    "monthly_usd_cents": 2000,
+    "annual_usd_cents": 20000,
+    "checked": "2026-12-14",
+    "source": "https://claude.com/pricing"
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "unit": "plan",
+    "monthly_usd_cents": 2000,
+    "annual_usd_cents": 20000,
+    "checked": "2026-12-14",
+    "source": "https://www.perplexity.ai/hub"
+  },
+  {
+    "slug": "sale-samurai",
+    "name": "Sale Samurai",
+    "unit": "plan",
+    "monthly_usd_cents": 1999,
+    "annual_usd_cents": 19990,
+    "checked": "2026-12-14",
+    "source": "https://salesamurai.io/"
+  },
+  {
+    "slug": "housecanary",
+    "name": "HouseCanary",
+    "unit": "plan",
+    "monthly_usd_cents": 1900,
+    "annual_usd_cents": 19000,
+    "checked": "2026-12-14",
+    "source": "https://www.housecanary.com/pricing"
+  },
+  {
+    "slug": "fomrix",
+    "name": "Fomrix",
+    "unit": "plan",
+    "monthly_usd_cents": 1299,
+    "annual_usd_cents": 11999,
+    "checked": "2026-12-14",
+    "source": "https://fomrix.com/pricing"
+  },
+  {
+    "slug": "auphonic",
+    "name": "Auphonic",
+    "unit": "plan",
+    "monthly_usd_cents": 1300,
+    "annual_usd_cents": 13200,
+    "checked": "2026-12-14",
+    "source": "https://auphonic.com/pricing"
+  },
+  {
+    "slug": "picontap",
+    "name": "PicOnTap",
+    "unit": "plan",
+    "monthly_usd_cents": 680,
+    "annual_usd_cents": 6000,
+    "checked": "2026-12-14",
+    "source": "https://picontap.com/pricing"
+  },
+  {
+    "slug": "geardex",
+    "name": "GearDex",
+    "unit": "plan",
+    "monthly_usd_cents": 400,
+    "annual_usd_cents": 3900,
+    "checked": "2026-12-14",
+    "source": "https://www.geardex.app/pricing"
+  },
+  {
+    "slug": "erank",
+    "name": "eRank",
+    "unit": "plan",
+    "monthly_usd_cents": 599,
+    "annual_usd_cents": 6599,
+    "checked": "2026-12-14",
+    "source": "https://erank.com/plans"
+  }
+]

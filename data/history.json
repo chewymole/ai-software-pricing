@@ -1,0 +1,344 @@
+[
+  {
+    "slug": "supergrok",
+    "recorded": "2026-11-17",
+    "previous_monthly_usd_cents": 1000,
+    "new_monthly_usd_cents": 3000
+  },
+  {
+    "slug": "synthesia",
+    "recorded": "2026-10-05",
+    "previous_monthly_usd_cents": 1400,
+    "new_monthly_usd_cents": 2900
+  },
+  {
+    "slug": "adobe-podcast",
+    "recorded": "2026-12-11",
+    "previous_monthly_usd_cents": 999,
+    "new_monthly_usd_cents": 1999
+  },
+  {
+    "slug": "reimaginehome",
+    "recorded": "2026-12-11",
+    "previous_monthly_usd_cents": 1400,
+    "new_monthly_usd_cents": 1900
+  },
+  {
+    "slug": "grok",
+    "recorded": "2026-11-17",
+    "previous_monthly_usd_cents": 1000,
+    "new_monthly_usd_cents": 800
+  },
+  {
+    "slug": "mem-ai",
+    "recorded": "2026-10-12",
+    "previous_monthly_usd_cents": 1200,
+    "new_monthly_usd_cents": 900
+  },
+  {
+    "slug": "dall-e",
+    "recorded": "2026-12-12",
+    "previous_monthly_usd_cents": 2000,
+    "new_monthly_usd_cents": 800
+  },
+  {
+    "slug": "imagen",
+    "recorded": "2026-12-11",
+    "previous_monthly_usd_cents": 1999,
+    "new_monthly_usd_cents": 499
+  },
+  {
+    "slug": "lindy",
+    "recorded": "2026-11-18",
+    "previous_monthly_usd_cents": 4999,
+    "new_monthly_usd_cents": 2999
+  },
+  {
+    "slug": "clickup-brain",
+    "recorded": "2026-07-14",
+    "previous_monthly_usd_cents": 700,
+    "new_monthly_usd_cents": 900
+  },
+  {
+    "slug": "synthesia",
+    "recorded": "2026-08-18",
+    "previous_monthly_usd_cents": 1900,
+    "new_monthly_usd_cents": 1400
+  },
+  {
+    "slug": "top-producer",
+    "recorded": "2026-06-09",
+    "previous_monthly_usd_cents": 12900,
+    "new_monthly_usd_cents": 17900
+  },
+  {
+    "slug": "top-producer",
+    "recorded": "2026-06-05",
+    "previous_monthly_usd_cents": 12900,
+    "new_monthly_usd_cents": 17900
+  },
+  {
+    "slug": "lindy",
+    "recorded": "2026-06-09",
+    "previous_monthly_usd_cents": 1999,
+    "new_monthly_usd_cents": 4999
+  },
+  {
+    "slug": "top-producer",
+    "recorded": "2026-05-24",
+    "previous_monthly_usd_cents": 10900,
+    "new_monthly_usd_cents": 12900
+  },
+  {
+    "slug": "castmagic",
+    "recorded": "2026-06-07",
+    "previous_monthly_usd_cents": 2100,
+    "new_monthly_usd_cents": 3900
+  },
+  {
+    "slug": "ideogram",
+    "recorded": "2026-06-09",
+    "previous_monthly_usd_cents": 800,
+    "new_monthly_usd_cents": 2000
+  },
+  {
+    "slug": "castmagic",
+    "recorded": "2026-06-08",
+    "previous_monthly_usd_cents": 2900,
+    "new_monthly_usd_cents": 3900
+  },
+  {
+    "slug": "dynamic-mockups",
+    "recorded": "2026-06-05",
+    "previous_monthly_usd_cents": 1500,
+    "new_monthly_usd_cents": 2500
+  },
+  {
+    "slug": "saleswise",
+    "recorded": "2026-05-24",
+    "previous_monthly_usd_cents": 2900,
+    "new_monthly_usd_cents": 3900
+  },
+  {
+    "slug": "surfer-seo",
+    "recorded": "2026-06-05",
+    "previous_monthly_usd_cents": 4920,
+    "new_monthly_usd_cents": 5900
+  },
+  {
+    "slug": "podcastle",
+    "recorded": "2026-06-09",
+    "previous_monthly_usd_cents": 1199,
+    "new_monthly_usd_cents": 1999
+  },
+  {
+    "slug": "alura",
+    "recorded": "2026-06-07",
+    "previous_monthly_usd_cents": 799,
+    "new_monthly_usd_cents": 1499
+  },
+  {
+    "slug": "callrail",
+    "recorded": "2026-06-09",
+    "previous_monthly_usd_cents": 5000,
+    "new_monthly_usd_cents": 5500
+  },
+  {
+    "slug": "tidio",
+    "recorded": "2026-06-05",
+    "previous_monthly_usd_cents": 2417,
+    "new_monthly_usd_cents": 2900
+  },
+  {
+    "slug": "erank",
+    "recorded": "2026-06-05",
+    "previous_monthly_usd_cents": 599,
+    "new_monthly_usd_cents": 999
+  },
+  {
+    "slug": "adobe-podcast",
+    "recorded": "2026-05-24",
+    "previous_monthly_usd_cents": 599,
+    "new_monthly_usd_cents": 999
+  },
+  {
+    "slug": "mem-ai",
+    "recorded": "2026-05-24",
+    "previous_monthly_usd_cents": 833,
+    "new_monthly_usd_cents": 1200
+  },
+  {
+    "slug": "canva-magic-studio",
+    "recorded": "2026-06-17",
+    "previous_monthly_usd_cents": 1500,
+    "new_monthly_usd_cents": 1800
+  },
+  {
+    "slug": "photoroom",
+    "recorded": "2026-05-24",
+    "previous_monthly_usd_cents": 999,
+    "new_monthly_usd_cents": 1299
+  },
+  {
+    "slug": "quickbooks-ai",
+    "recorded": "2026-05-24",
+    "previous_monthly_usd_cents": 3500,
+    "new_monthly_usd_cents": 3800
+  },
+  {
+    "slug": "gamma",
+    "recorded": "2026-06-05",
+    "previous_monthly_usd_cents": 800,
+    "new_monthly_usd_cents": 1000
+  },
+  {
+    "slug": "leonardo-ai",
+    "recorded": "2026-06-05",
+    "previous_monthly_usd_cents": 1000,
+    "new_monthly_usd_cents": 1200
+  },
+  {
+    "slug": "make",
+    "recorded": "2026-05-24",
+    "previous_monthly_usd_cents": 1059,
+    "new_monthly_usd_cents": 1200
+  },
+  {
+    "slug": "ideogram",
+    "recorded": "2026-06-05",
+    "previous_monthly_usd_cents": 700,
+    "new_monthly_usd_cents": 800
+  },
+  {
+    "slug": "make",
+    "recorded": "2026-06-05",
+    "previous_monthly_usd_cents": 1200,
+    "new_monthly_usd_cents": 1059
+  },
+  {
+    "slug": "auphonic",
+    "recorded": "2026-06-05",
+    "previous_monthly_usd_cents": 1300,
+    "new_monthly_usd_cents": 1100
+  },
+  {
+    "slug": "taskade",
+    "recorded": "2026-05-24",
+    "previous_monthly_usd_cents": 800,
+    "new_monthly_usd_cents": 600
+  },
+  {
+    "slug": "podcastle",
+    "recorded": "2026-05-24",
+    "previous_monthly_usd_cents": 1499,
+    "new_monthly_usd_cents": 1199
+  },
+  {
+    "slug": "erank",
+    "recorded": "2026-06-07",
+    "previous_monthly_usd_cents": 999,
+    "new_monthly_usd_cents": 599
+  },
+  {
+    "slug": "opus-clip",
+    "recorded": "2026-05-24",
+    "previous_monthly_usd_cents": 1900,
+    "new_monthly_usd_cents": 1500
+  },
+  {
+    "slug": "tidio",
+    "recorded": "2026-05-24",
+    "previous_monthly_usd_cents": 2900,
+    "new_monthly_usd_cents": 2417
+  },
+  {
+    "slug": "auphonic",
+    "recorded": "2026-05-24",
+    "previous_monthly_usd_cents": 1800,
+    "new_monthly_usd_cents": 1300
+  },
+  {
+    "slug": "dynamic-mockups",
+    "recorded": "2026-06-07",
+    "previous_monthly_usd_cents": 2500,
+    "new_monthly_usd_cents": 1900
+  },
+  {
+    "slug": "alura",
+    "recorded": "2026-05-24",
+    "previous_monthly_usd_cents": 1399,
+    "new_monthly_usd_cents": 799
+  },
+  {
+    "slug": "alura",
+    "recorded": "2026-06-08",
+    "previous_monthly_usd_cents": 1499,
+    "new_monthly_usd_cents": 799
+  },
+  {
+    "slug": "copy-ai",
+    "recorded": "2026-05-24",
+    "previous_monthly_usd_cents": 3600,
+    "new_monthly_usd_cents": 2900
+  },
+  {
+    "slug": "castmagic",
+    "recorded": "2026-06-09",
+    "previous_monthly_usd_cents": 3900,
+    "new_monthly_usd_cents": 2900
+  },
+  {
+    "slug": "synthesia",
+    "recorded": "2026-06-09",
+    "previous_monthly_usd_cents": 2900,
+    "new_monthly_usd_cents": 1900
+  },
+  {
+    "slug": "castmagic",
+    "recorded": "2026-06-08",
+    "previous_monthly_usd_cents": 3900,
+    "new_monthly_usd_cents": 2900
+  },
+  {
+    "slug": "google-gemini",
+    "recorded": "2026-05-24",
+    "previous_monthly_usd_cents": 1999,
+    "new_monthly_usd_cents": 999
+  },
+  {
+    "slug": "microsoft-copilot",
+    "recorded": "2026-06-09",
+    "previous_monthly_usd_cents": 2000,
+    "new_monthly_usd_cents": 999
+  },
+  {
+    "slug": "reimaginehome",
+    "recorded": "2026-05-24",
+    "previous_monthly_usd_cents": 2900,
+    "new_monthly_usd_cents": 1400
+  },
+  {
+    "slug": "manus",
+    "recorded": "2026-06-09",
+    "previous_monthly_usd_cents": 3900,
+    "new_monthly_usd_cents": 2000
+  },
+  {
+    "slug": "lindy",
+    "recorded": "2026-06-05",
+    "previous_monthly_usd_cents": 4999,
+    "new_monthly_usd_cents": 1999
+  },
+  {
+    "slug": "top-producer",
+    "recorded": "2026-06-07",
+    "previous_monthly_usd_cents": 17900,
+    "new_monthly_usd_cents": 12900
+  },
+  {
+    "slug": "gumloop",
+    "recorded": "2026-06-09",
+    "previous_monthly_usd_cents": 9700,
+    "new_monthly_usd_cents": 3700
+  }
+]

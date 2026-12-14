@@ -1,0 +1,938 @@
+[
+  {
+    "slug": "activecampaign",
+    "name": "ActiveCampaign",
+    "model": "paid",
+    "listed_price": "$15/mo (billed annually)",
+    "vendor_url": "https://www.activecampaign.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/activecampaign-review"
+  },
+  {
+    "slug": "adobe-firefly",
+    "name": "Adobe Firefly",
+    "model": "freemium",
+    "listed_price": "$9.99/mo",
+    "vendor_url": "https://www.adobe.com/products/firefly/plans.html",
+    "review_url": "https://bestaipacks.com/tool/adobe-firefly-review"
+  },
+  {
+    "slug": "adobe-podcast",
+    "name": "Adobe Podcast",
+    "model": "freemium",
+    "listed_price": "$19.99/mo",
+    "vendor_url": "https://podcast.adobe.com/plans",
+    "review_url": "https://bestaipacks.com/tool/adobe-podcast-review"
+  },
+  {
+    "slug": "agencyzoom",
+    "name": "AgencyZoom",
+    "model": "paid",
+    "listed_price": "$149/mo ($119.20/mo billed annually)",
+    "vendor_url": "https://app.agencyzoom.com/signup",
+    "review_url": "https://bestaipacks.com/tool/agencyzoom-review"
+  },
+  {
+    "slug": "ai-ghost-mannequin",
+    "name": "AI Ghost Mannequin",
+    "model": "freemium",
+    "listed_price": "$9 one-time",
+    "vendor_url": "https://aighostmannequin.com/",
+    "review_url": "https://bestaipacks.com/tool/ai-ghost-mannequin-review"
+  },
+  {
+    "slug": "ai-video-dubbing",
+    "name": "AI Video Dubbing",
+    "model": "freemium",
+    "listed_price": "$9.90/mo",
+    "vendor_url": "https://webdubbing.io/",
+    "review_url": "https://bestaipacks.com/tool/ai-video-dubbing-review"
+  },
+  {
+    "slug": "aibanner",
+    "name": "AIBanner",
+    "model": "freemium",
+    "listed_price": "$12/mo",
+    "vendor_url": "https://www.aibanner.ai/pricing",
+    "review_url": "https://bestaipacks.com/tool/aibanner-review"
+  },
+  {
+    "slug": "alitu",
+    "name": "Alitu",
+    "model": "paid",
+    "listed_price": "$38/mo",
+    "vendor_url": "https://alitu.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/alitu-review"
+  },
+  {
+    "slug": "alura",
+    "name": "Alura",
+    "model": "freemium",
+    "listed_price": "$11.99/mo ($7.99/mo billed annually)",
+    "vendor_url": "https://www.alura.io/pricing",
+    "review_url": "https://bestaipacks.com/tool/alura-review"
+  },
+  {
+    "slug": "amplemarket",
+    "name": "Amplemarket",
+    "model": "paid",
+    "listed_price": "$600/mo",
+    "vendor_url": "https://www.amplemarket.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/amplemarket-review"
+  },
+  {
+    "slug": "auphonic",
+    "name": "Auphonic",
+    "model": "freemium",
+    "listed_price": "$13/mo ($11/mo billed annually)",
+    "vendor_url": "https://auphonic.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/auphonic-review"
+  },
+  {
+    "slug": "beautiful-ai",
+    "name": "Beautiful.ai",
+    "model": "paid",
+    "listed_price": "$45/mo ($14.50/mo billed annually)",
+    "vendor_url": "https://www.beautiful.ai/pricing",
+    "review_url": "https://bestaipacks.com/tool/beautiful-ai-review"
+  },
+  {
+    "slug": "brevo",
+    "name": "Brevo",
+    "model": "freemium",
+    "listed_price": "$9/mo",
+    "vendor_url": "https://www.brevo.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/brevo-review"
+  },
+  {
+    "slug": "callrail",
+    "name": "CallRail",
+    "model": "trial",
+    "listed_price": "$55/mo",
+    "vendor_url": "https://www.callrail.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/callrail-review"
+  },
+  {
+    "slug": "canva-magic-studio",
+    "name": "Canva Magic Studio",
+    "model": "freemium",
+    "listed_price": "$18/mo",
+    "vendor_url": "https://www.canva.com/pricing/",
+    "review_url": "https://bestaipacks.com/tool/canva-magic-studio-review"
+  },
+  {
+    "slug": "capsule-crm",
+    "name": "Capsule CRM",
+    "model": "freemium",
+    "listed_price": "$22/user/mo ($18/user/mo billed annually)",
+    "vendor_url": "https://capsulecrm.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/capsule-crm-review"
+  },
+  {
+    "slug": "castmagic",
+    "name": "Castmagic",
+    "model": "paid",
+    "listed_price": "$29/mo ($19/mo billed annually)",
+    "vendor_url": "https://www.castmagic.io/pricing",
+    "review_url": "https://bestaipacks.com/tool/castmagic-review"
+  },
+  {
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "model": "freemium",
+    "listed_price": "$8/mo",
+    "vendor_url": "https://openai.com/index/introducing-chatgpt-go/",
+    "review_url": "https://bestaipacks.com/tool/chatgpt-review"
+  },
+  {
+    "slug": "cinc",
+    "name": "CINC",
+    "model": "paid",
+    "listed_price": null,
+    "vendor_url": "https://www.cincpro.com",
+    "review_url": "https://bestaipacks.com/tool/cinc-review"
+  },
+  {
+    "slug": "claude",
+    "name": "Claude",
+    "model": "freemium",
+    "listed_price": "$20/mo ($17/mo billed annually)",
+    "vendor_url": "https://claude.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/claude-review"
+  },
+  {
+    "slug": "clickup-brain",
+    "name": "ClickUp Brain",
+    "model": "freemium",
+    "listed_price": "$12/user/mo ($9/user/mo billed annually)",
+    "vendor_url": "https://clickup.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/clickup-brain-review"
+  },
+  {
+    "slug": "close-crm",
+    "name": "Close CRM",
+    "model": "paid",
+    "listed_price": "$19/mo ($9/mo billed annually)",
+    "vendor_url": "https://www.close.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/close-crm-review"
+  },
+  {
+    "slug": "cloudtalk",
+    "name": "CloudTalk",
+    "model": "trial",
+    "listed_price": "$34/user/mo ($25/user/mo billed annually)",
+    "vendor_url": "https://www.cloudtalk.io/pricing",
+    "review_url": "https://bestaipacks.com/tool/cloudtalk-review"
+  },
+  {
+    "slug": "copy-ai",
+    "name": "Copy.ai",
+    "model": "freemium",
+    "listed_price": "$29/mo ($24/mo billed annually)",
+    "vendor_url": "https://www.copy.ai/pricing",
+    "review_url": "https://bestaipacks.com/tool/copy-ai-review"
+  },
+  {
+    "slug": "dall-e",
+    "name": "ChatGPT Images (formerly DALL-E)",
+    "model": "freemium",
+    "listed_price": "$8/mo",
+    "vendor_url": "https://openai.com/index/introducing-chatgpt-go/",
+    "review_url": "https://bestaipacks.com/tool/dall-e-review"
+  },
+  {
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "model": "free",
+    "listed_price": null,
+    "vendor_url": "https://chat.deepseek.com",
+    "review_url": "https://bestaipacks.com/tool/deepseek-review"
+  },
+  {
+    "slug": "descript",
+    "name": "Descript",
+    "model": "freemium",
+    "listed_price": "$24/mo ($16/mo billed annually)",
+    "vendor_url": "https://www.descript.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/descript-review"
+  },
+  {
+    "slug": "devin",
+    "name": "Devin",
+    "model": "freemium",
+    "listed_price": "$20/mo",
+    "vendor_url": "https://devin.ai/pricing",
+    "review_url": "https://bestaipacks.com/tool/devin-review"
+  },
+  {
+    "slug": "dify",
+    "name": "Dify",
+    "model": "freemium",
+    "listed_price": "$59/mo",
+    "vendor_url": "https://dify.ai/pricing",
+    "review_url": "https://bestaipacks.com/tool/dify-review"
+  },
+  {
+    "slug": "durable",
+    "name": "Durable",
+    "model": "freemium",
+    "listed_price": "$25/mo ($22/mo billed annually)",
+    "vendor_url": "https://durable.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/durable-review"
+  },
+  {
+    "slug": "dynamic-mockups",
+    "name": "Dynamic Mockups",
+    "model": "freemium",
+    "listed_price": "$19/mo ($15/mo billed annually)",
+    "vendor_url": "https://dynamicmockups.com/pricing/",
+    "review_url": "https://bestaipacks.com/tool/dynamic-mockups-review"
+  },
+  {
+    "slug": "erank",
+    "name": "eRank",
+    "model": "freemium",
+    "listed_price": "$5.99/mo ($5.50/mo billed annually)",
+    "vendor_url": "https://erank.com/plans",
+    "review_url": "https://bestaipacks.com/tool/erank-review"
+  },
+  {
+    "slug": "ezlynx",
+    "name": "EZLynx",
+    "model": "paid",
+    "listed_price": null,
+    "vendor_url": "https://www.ezlynx.com",
+    "review_url": "https://bestaipacks.com/tool/ezlynx-review"
+  },
+  {
+    "slug": "fireflies-ai",
+    "name": "Fireflies.ai",
+    "model": "freemium",
+    "listed_price": "$10/user/mo (billed annually)",
+    "vendor_url": "https://fireflies.ai/pricing",
+    "review_url": "https://bestaipacks.com/tool/fireflies-ai-review"
+  },
+  {
+    "slug": "fixmyprompt",
+    "name": "FixMyPrompt",
+    "model": "freemium",
+    "listed_price": "$19/mo",
+    "vendor_url": "https://fixmyprompt.net/pricing",
+    "review_url": "https://bestaipacks.com/tool/fixmyprompt-review"
+  },
+  {
+    "slug": "flux",
+    "name": "Flux",
+    "model": "freemium",
+    "listed_price": "$0.009/image",
+    "vendor_url": "https://bfl.ai/blog/flux-3-image-klein",
+    "review_url": "https://bestaipacks.com/tool/flux-review"
+  },
+  {
+    "slug": "fomrix",
+    "name": "Fomrix",
+    "model": "freemium",
+    "listed_price": "$12.99/mo ($10/mo billed annually)",
+    "vendor_url": "https://fomrix.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/fomrix-review"
+  },
+  {
+    "slug": "founden",
+    "name": "Founden",
+    "model": "freemium",
+    "listed_price": "$29/mo (intro $9 for first month)",
+    "vendor_url": "https://founden.ai/pricing",
+    "review_url": "https://bestaipacks.com/tool/founden-review"
+  },
+  {
+    "slug": "foxit",
+    "name": "Foxit PDF Editor",
+    "model": "paid",
+    "listed_price": "$16.99/mo ($10.83/mo billed annually)",
+    "vendor_url": "https://www.foxit.com/pdf-editor/pricing/",
+    "review_url": "https://bestaipacks.com/tool/foxit-review"
+  },
+  {
+    "slug": "gamma",
+    "name": "Gamma",
+    "model": "freemium",
+    "listed_price": "$10/mo",
+    "vendor_url": "https://gamma.app/pricing",
+    "review_url": "https://bestaipacks.com/tool/gamma-review"
+  },
+  {
+    "slug": "geardex",
+    "name": "GearDex",
+    "model": "freemium",
+    "listed_price": "$4/mo ($3.25/mo billed annually)",
+    "vendor_url": "https://www.geardex.app/pricing",
+    "review_url": "https://bestaipacks.com/tool/geardex-review"
+  },
+  {
+    "slug": "geoecho",
+    "name": "GeoEcho",
+    "model": "paid",
+    "listed_price": "$29/mo ($23/mo billed annually)",
+    "vendor_url": "https://geoecho.ai/pricing",
+    "review_url": "https://bestaipacks.com/tool/geoecho-review"
+  },
+  {
+    "slug": "gohighlevel",
+    "name": "GoHighLevel",
+    "model": "paid",
+    "listed_price": "$97/mo",
+    "vendor_url": "https://www.gohighlevel.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/gohighlevel-review"
+  },
+  {
+    "slug": "google-gemini",
+    "name": "Google Gemini",
+    "model": "freemium",
+    "listed_price": "$4.99/mo",
+    "vendor_url": "https://one.google.com/about/google-ai-plans/",
+    "review_url": "https://bestaipacks.com/tool/google-gemini-review"
+  },
+  {
+    "slug": "grammarly",
+    "name": "Grammarly",
+    "model": "freemium",
+    "listed_price": "$12/mo (billed annually)",
+    "vendor_url": "https://www.grammarly.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/grammarly-review"
+  },
+  {
+    "slug": "grok",
+    "name": "Grok",
+    "model": "freemium",
+    "listed_price": "$8/mo",
+    "vendor_url": "https://grok.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/grok-review"
+  },
+  {
+    "slug": "gumloop",
+    "name": "Gumloop",
+    "model": "trial",
+    "listed_price": "$37/mo",
+    "vendor_url": "https://www.gumloop.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/gumloop-review"
+  },
+  {
+    "slug": "hawksoft",
+    "name": "HawkSoft",
+    "model": "paid",
+    "listed_price": null,
+    "vendor_url": "https://www.hawksoft.com",
+    "review_url": "https://bestaipacks.com/tool/hawksoft-review"
+  },
+  {
+    "slug": "herohunt-ai",
+    "name": "HeroHunt.ai",
+    "model": "trial",
+    "listed_price": "$99/mo ($82.50/mo billed annually)",
+    "vendor_url": "https://www.herohunt.ai/plans/",
+    "review_url": "https://bestaipacks.com/tool/herohunt-ai-review"
+  },
+  {
+    "slug": "housecanary",
+    "name": "HouseCanary",
+    "model": "paid",
+    "listed_price": "$19/mo ($15.83/mo billed annually)",
+    "vendor_url": "https://www.housecanary.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/housecanary-review"
+  },
+  {
+    "slug": "hubspot",
+    "name": "HubSpot",
+    "model": "freemium",
+    "listed_price": "$20/seat/mo",
+    "vendor_url": "https://www.hubspot.com/products/crm/starter",
+    "review_url": "https://bestaipacks.com/tool/hubspot-review"
+  },
+  {
+    "slug": "ideogram",
+    "name": "Ideogram",
+    "model": "freemium",
+    "listed_price": "$20/mo",
+    "vendor_url": "https://docs.ideogram.ai/plans-and-billing/available-plans",
+    "review_url": "https://bestaipacks.com/tool/ideogram-review"
+  },
+  {
+    "slug": "imagen",
+    "name": "Google Imagen",
+    "model": "freemium",
+    "listed_price": "$4.99/mo",
+    "vendor_url": "https://one.google.com/about/google-ai-plans/",
+    "review_url": "https://bestaipacks.com/tool/imagen-review"
+  },
+  {
+    "slug": "jasper",
+    "name": "Jasper",
+    "model": "trial",
+    "listed_price": "$69/seat/mo ($59/seat/mo billed annually)",
+    "vendor_url": "https://www.jasper.ai/pricing",
+    "review_url": "https://bestaipacks.com/tool/jasper-review"
+  },
+  {
+    "slug": "kartra",
+    "name": "Kartra",
+    "model": "paid",
+    "listed_price": "$59/mo ($52/mo billed annually)",
+    "vendor_url": "https://kartra.com/plans-and-pricing/",
+    "review_url": "https://bestaipacks.com/tool/kartra-review"
+  },
+  {
+    "slug": "klaviyo",
+    "name": "Klaviyo",
+    "model": "freemium",
+    "listed_price": "$20/mo",
+    "vendor_url": "https://www.klaviyo.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/klaviyo-review"
+  },
+  {
+    "slug": "krispcall",
+    "name": "KrispCall",
+    "model": "paid",
+    "listed_price": "$15/user/mo ($12/user/mo billed annually)",
+    "vendor_url": "https://krispcall.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/krispcall-review"
+  },
+  {
+    "slug": "laxis",
+    "name": "Laxis",
+    "model": "freemium",
+    "listed_price": "$15.99/mo ($9.99/mo billed annually)",
+    "vendor_url": "https://help.laxis.com/billing/",
+    "review_url": "https://bestaipacks.com/tool/laxis-review"
+  },
+  {
+    "slug": "learnworlds",
+    "name": "LearnWorlds",
+    "model": "trial",
+    "listed_price": "$49/mo ($44/mo billed annually)",
+    "vendor_url": "https://www.learnworlds.com/compare/learnworlds-vs-learndash/",
+    "review_url": "https://bestaipacks.com/tool/learnworlds-review"
+  },
+  {
+    "slug": "leonardo-ai",
+    "name": "Leonardo AI",
+    "model": "freemium",
+    "listed_price": "$12/mo",
+    "vendor_url": "https://leonardo.ai/pricing",
+    "review_url": "https://bestaipacks.com/tool/leonardo-ai-review"
+  },
+  {
+    "slug": "lindy",
+    "name": "Lindy",
+    "model": "freemium",
+    "listed_price": "$49.99/user/mo",
+    "vendor_url": "https://www.lindy.ai/pricing",
+    "review_url": "https://bestaipacks.com/tool/lindy-review"
+  },
+  {
+    "slug": "lofty",
+    "name": "Lofty",
+    "model": "paid",
+    "listed_price": null,
+    "vendor_url": "https://lofty.com/price-packages",
+    "review_url": "https://bestaipacks.com/tool/lofty-review"
+  },
+  {
+    "slug": "mailchimp",
+    "name": "Mailchimp",
+    "model": "freemium",
+    "listed_price": "$13/mo",
+    "vendor_url": "https://mailchimp.com/en/pricing/marketing/compare-plans/",
+    "review_url": "https://bestaipacks.com/tool/mailchimp-review"
+  },
+  {
+    "slug": "make",
+    "name": "Make",
+    "model": "freemium",
+    "listed_price": "Credit-based pricing",
+    "vendor_url": "https://www.make.com/en/pricing",
+    "review_url": "https://bestaipacks.com/tool/make-review"
+  },
+  {
+    "slug": "manus",
+    "name": "Manus",
+    "model": "paid",
+    "listed_price": "$20/mo",
+    "vendor_url": "https://manus.im/pricing",
+    "review_url": "https://bestaipacks.com/tool/manus-review"
+  },
+  {
+    "slug": "marmalead",
+    "name": "Marmalead",
+    "model": "paid",
+    "listed_price": "$19/mo",
+    "vendor_url": "https://marmalead.com/merriweather/",
+    "review_url": "https://bestaipacks.com/tool/marmalead-review"
+  },
+  {
+    "slug": "mem-ai",
+    "name": "Mem",
+    "model": "freemium",
+    "listed_price": "No new subscriptions",
+    "vendor_url": "https://get.mem.ai",
+    "review_url": "https://bestaipacks.com/tool/mem-ai-review"
+  },
+  {
+    "slug": "meta-ai",
+    "name": "Meta AI",
+    "model": "free",
+    "listed_price": null,
+    "vendor_url": "https://www.meta.ai",
+    "review_url": "https://bestaipacks.com/tool/meta-ai-review"
+  },
+  {
+    "slug": "microsoft-copilot",
+    "name": "Microsoft Copilot",
+    "model": "freemium",
+    "listed_price": "$25.20/user/mo ($21/user/mo billed annually)",
+    "vendor_url": "https://www.microsoft.com/en/copilot/pricing/business",
+    "review_url": "https://bestaipacks.com/tool/microsoft-copilot-review"
+  },
+  {
+    "slug": "midjourney",
+    "name": "Midjourney",
+    "model": "paid",
+    "listed_price": "$10/mo",
+    "vendor_url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+    "review_url": "https://bestaipacks.com/tool/midjourney-review"
+  },
+  {
+    "slug": "mistral-le-chat",
+    "name": "Mistral Vibe (formerly Le Chat)",
+    "model": "freemium",
+    "listed_price": "$14.99/mo",
+    "vendor_url": "https://mistral.ai/pricing",
+    "review_url": "https://bestaipacks.com/tool/mistral-le-chat-review"
+  },
+  {
+    "slug": "monday",
+    "name": "Monday.com",
+    "model": "freemium",
+    "listed_price": "$12/seat/mo ($9/seat/mo billed annually)",
+    "vendor_url": "https://monday.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/monday-review"
+  },
+  {
+    "slug": "motion",
+    "name": "Motion",
+    "model": "paid",
+    "listed_price": "$29/seat/mo ($19/seat/mo billed annually)",
+    "vendor_url": "https://www.usemotion.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/motion-review"
+  },
+  {
+    "slug": "my-ai-front-desk",
+    "name": "My AI Front Desk",
+    "model": "trial",
+    "listed_price": "$99/mo ($79/mo billed annually)",
+    "vendor_url": "https://www.myaifrontdesk.com/?authuser=0",
+    "review_url": "https://bestaipacks.com/tool/my-ai-front-desk-review"
+  },
+  {
+    "slug": "n8n",
+    "name": "n8n",
+    "model": "freemium",
+    "listed_price": "$24/mo ($20/mo billed annually)",
+    "vendor_url": "https://n8n.io/pricing/",
+    "review_url": "https://bestaipacks.com/tool/n8n-review"
+  },
+  {
+    "slug": "notion-ai",
+    "name": "Notion AI",
+    "model": "freemium",
+    "listed_price": "$24/user/mo",
+    "vendor_url": "https://www.notion.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/notion-ai-review"
+  },
+  {
+    "slug": "omnisend",
+    "name": "Omnisend",
+    "model": "freemium",
+    "listed_price": "$16/mo",
+    "vendor_url": "https://support.omnisend.com/en/articles/3533018-omnisend-pricing-plans-2026",
+    "review_url": "https://bestaipacks.com/tool/omnisend-review"
+  },
+  {
+    "slug": "opus-clip",
+    "name": "Opus Clip",
+    "model": "freemium",
+    "listed_price": "$15/mo",
+    "vendor_url": "https://www.opus.pro/pricing",
+    "review_url": "https://bestaipacks.com/tool/opus-clip-review"
+  },
+  {
+    "slug": "otter-ai",
+    "name": "Otter.ai",
+    "model": "freemium",
+    "listed_price": "$16.99/mo ($8.33/mo billed annually)",
+    "vendor_url": "https://apps.apple.com/us/app/otter-transcribe-voice-notes/id1276437113",
+    "review_url": "https://bestaipacks.com/tool/otter-ai-review"
+  },
+  {
+    "slug": "pdfelement",
+    "name": "Wondershare PDFelement",
+    "model": "paid",
+    "listed_price": "$10.75/mo (billed annually)",
+    "vendor_url": "https://pdf.wondershare.com/store/windows-individuals.html",
+    "review_url": "https://bestaipacks.com/tool/pdfelement-review"
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "model": "freemium",
+    "listed_price": "$20/mo ($17/mo billed annually)",
+    "vendor_url": "https://www.perplexity.ai/hub",
+    "review_url": "https://bestaipacks.com/tool/perplexity-review"
+  },
+  {
+    "slug": "photoroom",
+    "name": "Photoroom",
+    "model": "freemium",
+    "listed_price": "$12.99/mo",
+    "vendor_url": "https://www.photoroom.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/photoroom-review"
+  },
+  {
+    "slug": "picontap",
+    "name": "PicOnTap",
+    "model": "freemium",
+    "listed_price": "$6.80/mo ($5/mo billed annually)",
+    "vendor_url": "https://picontap.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/picontap-review"
+  },
+  {
+    "slug": "podcastle",
+    "name": "Async",
+    "model": "freemium",
+    "listed_price": "$19.99/mo ($11.99/mo if paid annually)",
+    "vendor_url": "https://help.async.com/en/articles/6535067-how-does-async-creator-pricing-work",
+    "review_url": "https://bestaipacks.com/tool/podcastle-review"
+  },
+  {
+    "slug": "poe",
+    "name": "Poe",
+    "model": "freemium",
+    "listed_price": "$4.99/mo",
+    "vendor_url": "https://help.poe.com/hc/en-us/articles/19945140063636-Poe-Purchases-FAQs",
+    "review_url": "https://bestaipacks.com/tool/poe-review"
+  },
+  {
+    "slug": "quickbooks-ai",
+    "name": "QuickBooks (AI)",
+    "model": "paid",
+    "listed_price": "$38/mo",
+    "vendor_url": "https://quickbooks.intuit.com/pricing/",
+    "review_url": "https://bestaipacks.com/tool/quickbooks-ai-review"
+  },
+  {
+    "slug": "recall",
+    "name": "Recall",
+    "model": "freemium",
+    "listed_price": "$12/mo ($10/mo billed annually)",
+    "vendor_url": "https://www.recall.it/pricing",
+    "review_url": "https://bestaipacks.com/tool/recall-review"
+  },
+  {
+    "slug": "reclaim",
+    "name": "Reclaim.ai",
+    "model": "freemium",
+    "listed_price": "$12/mo ($10/mo if paid annually)",
+    "vendor_url": "https://reclaim.ai/pricing",
+    "review_url": "https://bestaipacks.com/tool/reclaim-review"
+  },
+  {
+    "slug": "reimaginehome",
+    "name": "REimagineHome",
+    "model": "freemium",
+    "listed_price": "$19/mo",
+    "vendor_url": "https://reimaginehome.ai/pricing",
+    "review_url": "https://bestaipacks.com/tool/reimaginehome-review"
+  },
+  {
+    "slug": "relevance-ai",
+    "name": "Relevance AI",
+    "model": "paid",
+    "listed_price": null,
+    "vendor_url": "https://relevanceai.com",
+    "review_url": "https://bestaipacks.com/tool/relevance-ai-review"
+  },
+  {
+    "slug": "repostit",
+    "name": "Repostit",
+    "model": "freemium",
+    "listed_price": "$5/mo",
+    "vendor_url": "https://repostit.io/pricing",
+    "review_url": "https://bestaipacks.com/tool/repostit-review"
+  },
+  {
+    "slug": "restb-ai",
+    "name": "Restb.ai",
+    "model": "paid",
+    "listed_price": null,
+    "vendor_url": "https://restb.ai",
+    "review_url": "https://bestaipacks.com/tool/restb-ai-review"
+  },
+  {
+    "slug": "riverside",
+    "name": "Riverside",
+    "model": "trial",
+    "listed_price": "$35/mo ($24/mo billed annually)",
+    "vendor_url": "https://riverside.fm/pricing",
+    "review_url": "https://bestaipacks.com/tool/riverside-review"
+  },
+  {
+    "slug": "sale-samurai",
+    "name": "Sale Samurai",
+    "model": "freemium",
+    "listed_price": "$19.99/mo ($16.65/mo billed annually)",
+    "vendor_url": "https://salesamurai.io/",
+    "review_url": "https://bestaipacks.com/tool/sale-samurai-review"
+  },
+  {
+    "slug": "salesforce-agentforce",
+    "name": "Salesforce Agentforce",
+    "model": "freemium",
+    "listed_price": "$2/per conversation",
+    "vendor_url": "https://www.salesforce.com/agentforce/pricing",
+    "review_url": "https://bestaipacks.com/tool/salesforce-agentforce-review"
+  },
+  {
+    "slug": "saleswise",
+    "name": "Saleswise",
+    "model": "paid",
+    "listed_price": "$39/mo",
+    "vendor_url": "https://www.saleswise.ai/",
+    "review_url": "https://bestaipacks.com/tool/saleswise-review"
+  },
+  {
+    "slug": "sanebox",
+    "name": "SaneBox",
+    "model": "trial",
+    "listed_price": "$9.49/mo ($5.42/mo billed annually)",
+    "vendor_url": "https://www.sanebox.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/sanebox-review"
+  },
+  {
+    "slug": "seedrouter",
+    "name": "SeedRouter",
+    "model": "paid",
+    "listed_price": null,
+    "vendor_url": "https://seedrouter.ai",
+    "review_url": "https://bestaipacks.com/tool/seedrouter-review"
+  },
+  {
+    "slug": "smallpdf",
+    "name": "Smallpdf",
+    "model": "freemium",
+    "listed_price": "$15/mo ($10/mo billed annually)",
+    "vendor_url": "https://smallpdf.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/smallpdf-review"
+  },
+  {
+    "slug": "smith-ai",
+    "name": "Smith.ai",
+    "model": "paid",
+    "listed_price": "$50/mo (25 calls)",
+    "vendor_url": "https://smith.ai/pricing/ai-receptionist",
+    "review_url": "https://bestaipacks.com/tool/smith-ai-review"
+  },
+  {
+    "slug": "socialecho",
+    "name": "SocialEcho",
+    "model": "freemium",
+    "listed_price": "$18.75/mo ($15/mo billed annually)",
+    "vendor_url": "https://www.socialecho.net/pricing",
+    "review_url": "https://bestaipacks.com/tool/socialecho-review"
+  },
+  {
+    "slug": "stable-diffusion",
+    "name": "Stable Diffusion",
+    "model": "free",
+    "listed_price": null,
+    "vendor_url": "https://stability.ai",
+    "review_url": "https://bestaipacks.com/tool/stable-diffusion-review"
+  },
+  {
+    "slug": "stewy",
+    "name": "Stewy",
+    "model": "freemium",
+    "listed_price": "$19/mo",
+    "vendor_url": "https://stewy.shop/pricing.html",
+    "review_url": "https://bestaipacks.com/tool/stewy-review"
+  },
+  {
+    "slug": "sunsama",
+    "name": "Sunsama",
+    "model": "paid",
+    "listed_price": "$22/mo ($17/mo billed annually)",
+    "vendor_url": "https://help.sunsama.com/docs/billing/overview/",
+    "review_url": "https://bestaipacks.com/tool/sunsama-review"
+  },
+  {
+    "slug": "supergrok",
+    "name": "SuperGrok",
+    "model": "paid",
+    "listed_price": "$30/mo",
+    "vendor_url": "https://x.ai/pricing",
+    "review_url": "https://bestaipacks.com/tool/supergrok-review"
+  },
+  {
+    "slug": "surfer-seo",
+    "name": "Surfer SEO",
+    "model": "paid",
+    "listed_price": "$59/mo",
+    "vendor_url": "https://surferseo.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/surfer-seo-review"
+  },
+  {
+    "slug": "surveymonkey",
+    "name": "SurveyMonkey",
+    "model": "freemium",
+    "listed_price": "$39/mo (billed annually)",
+    "vendor_url": "https://www.surveymonkey.com/pricing/individual/details/",
+    "review_url": "https://bestaipacks.com/tool/surveymonkey-review"
+  },
+  {
+    "slug": "synthesia",
+    "name": "Synthesia",
+    "model": "freemium",
+    "listed_price": "$19/mo ($14/mo billed annually)",
+    "vendor_url": "https://www.synthesia.io/pricing",
+    "review_url": "https://bestaipacks.com/tool/synthesia-review"
+  },
+  {
+    "slug": "taskade",
+    "name": "Taskade",
+    "model": "freemium",
+    "listed_price": "$6/mo (billed annually)",
+    "vendor_url": "https://www.taskade.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/taskade-review"
+  },
+  {
+    "slug": "tidio",
+    "name": "Tidio",
+    "model": "freemium",
+    "listed_price": "$29/mo",
+    "vendor_url": "https://www.tidio.com/blog/lyro-review/",
+    "review_url": "https://bestaipacks.com/tool/tidio-review"
+  },
+  {
+    "slug": "top-producer",
+    "name": "Top Producer",
+    "model": "paid",
+    "listed_price": "$179/mo",
+    "vendor_url": "https://www.topproducer.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/top-producer-review"
+  },
+  {
+    "slug": "trainual",
+    "name": "Trainual",
+    "model": "paid",
+    "listed_price": null,
+    "vendor_url": "https://trainual.com",
+    "review_url": "https://bestaipacks.com/tool/trainual-review"
+  },
+  {
+    "slug": "webflow",
+    "name": "Webflow",
+    "model": "freemium",
+    "listed_price": "$15/mo if choosing annual billing",
+    "vendor_url": "https://webflow.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/webflow-review"
+  },
+  {
+    "slug": "wegic",
+    "name": "Wegic",
+    "model": "trial",
+    "listed_price": "$39.90/mo ($23.90/mo billed annually)",
+    "vendor_url": "https://wegic.ai/pricing",
+    "review_url": "https://bestaipacks.com/tool/wegic-review"
+  },
+  {
+    "slug": "writesonic",
+    "name": "Writesonic",
+    "model": "paid",
+    "listed_price": "$99/mo ($79/mo billed annually)",
+    "vendor_url": "https://writesonic.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/writesonic-review"
+  },
+  {
+    "slug": "ylopo",
+    "name": "Ylopo",
+    "model": "paid",
+    "listed_price": null,
+    "vendor_url": "https://www.ylopo.com",
+    "review_url": "https://bestaipacks.com/tool/ylopo-review"
+  },
+  {
+    "slug": "zapier",
+    "name": "Zapier",
+    "model": "freemium",
+    "listed_price": "$29.99/mo",
+    "vendor_url": "https://zapier.com/pricing",
+    "review_url": "https://bestaipacks.com/tool/zapier-review"
+  }
+]
