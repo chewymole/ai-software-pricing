@@ -29,12 +29,19 @@ jobs:
             git commit -m "Refresh BestAIpacks pricing tables"
             git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
           fi
+      - name: Prepare optional Hugging Face mirror
+        if: vars.HF_REPO != ''
+        run: |
+          "$RUNNER_TEMP/env/bin/pip" install huggingface_hub==1.18.0
+          mkdir "$RUNNER_TEMP/mirror"
+          cp -r README.md data "$RUNNER_TEMP/mirror/"
       - name: Mirror to Hugging Face when configured
         env:
           HF_REPO: ${{ vars.HF_REPO }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
           if [[ -n "$HF_REPO" && -n "$HF_TOKEN" ]]; then
-            "$RUNNER_TEMP/env/bin/pip" install huggingface_hub==1.18.0
-            "$RUNNER_TEMP/env/bin/hf" upload "$HF_REPO" . . --type dataset --include "data/*" --include "README.md"
+            "$RUNNER_TEMP/env/bin/hf" upload "$HF_REPO" "$RUNNER_TEMP/mirror" . --type dataset
+          else
+            echo "::notice::Hugging Face mirror skipped. Configure HF_REPO and a dataset-scoped HF_TOKEN."
           fi

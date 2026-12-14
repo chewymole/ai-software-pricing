@@ -33,6 +33,8 @@ Compare subscription costs, inspect the evidence for annual discounts and track 
 | Published annual charges | [CSV](data/annual.csv) | [JSON](data/annual.json) | [Parquet](data/annual.parquet) |
 | Monthly price edits | [CSV](data/history.csv) | [JSON](data/history.json) | [Parquet](data/history.parquet) |
 
+Explore the [Hugging Face dataset viewer](https://huggingface.co/datasets/tgarver-gdm/ai-software-pricing) or browse the [GitHub repository](https://github.com/chewymole/ai-software-pricing). Check each host's revision date before comparing snapshots.
+
 ## How to read the data
 
 Join on `slug`. Monetary columns ending in `_usd_cents` are integer US cents. Dates use YYYY-MM-DD. The single Hugging Face split contains all records for each table.
