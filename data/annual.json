@@ -162,6 +162,15 @@
     "source": "https://riverside.fm/pricing"
   },
   {
+    "slug": "smallpdf",
+    "name": "Smallpdf (Pro)",
+    "unit": "plan",
+    "monthly_usd_cents": 1500,
+    "annual_usd_cents": 12000,
+    "checked": "2026-12-15",
+    "source": "https://smallpdf.com/pricing"
+  },
+  {
     "slug": "sunsama",
     "name": "Sunsama",
     "unit": "seat",
@@ -277,6 +286,15 @@
     "annual_usd_cents": 8400,
     "checked": "2026-12-15",
     "source": "https://webdubbing.io/"
+  },
+  {
+    "slug": "auphonic",
+    "name": "Auphonic (S, 9 hours per month)",
+    "unit": "plan",
+    "monthly_usd_cents": 1300,
+    "annual_usd_cents": 13200,
+    "checked": "2026-12-15",
+    "source": "https://auphonic.com/pricing"
   },
   {
     "slug": "midjourney",
