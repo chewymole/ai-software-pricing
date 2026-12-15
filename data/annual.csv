@@ -1,27 +1,38 @@
 slug,name,unit,monthly_usd_cents,annual_usd_cents,checked,source
-agencyzoom,AgencyZoom,plan,14900,143040,2026-12-14,https://app.agencyzoom.com/signup
-my-ai-front-desk,My AI Front Desk,plan,9900,94800,2026-12-14,https://www.myaifrontdesk.com/?authuser=0
+agencyzoom,AgencyZoom,plan,14900,143040,2026-12-15,https://app.agencyzoom.com/signup
+my-ai-front-desk,My AI Front Desk,plan,9900,94800,2026-12-15,https://www.myaifrontdesk.com/?authuser=0
+grammarly,Grammarly (Pro),seat,3000,14400,2026-12-15,https://support.grammarly.com/hc/en-us/articles/115000090011-How-much-does-Grammarly-Pro-cost
 herohunt-ai,HeroHunt.ai,plan,9900,99000,2026-12-14,https://www.herohunt.ai/plans/
-wegic,Wegic,plan,3990,28680,2026-12-14,https://wegic.ai/pricing
-riverside,Riverside,plan,3500,28800,2026-12-14,https://riverside.fm/pricing
-castmagic,Castmagic,plan,2900,23900,2026-12-14,https://www.castmagic.io/pricing
-otter-ai,Otter.ai (US App Store),seat,1699,9999,2026-12-14,https://apps.apple.com/us/app/otter-transcribe-voice-notes/id1276437113
+gohighlevel,GoHighLevel (Starter),plan,9700,97000,2026-12-15,https://www.gohighlevel.com/pricing
+wegic,Wegic,plan,3990,28680,2026-12-15,https://wegic.ai/pricing
+dify,Dify (Professional),plan,5900,59000,2026-12-15,https://dify.ai/pricing
+castmagic,Castmagic,plan,2900,23900,2026-12-15,https://www.castmagic.io/pricing
+otter-ai,Otter.ai (US App Store),seat,1699,9999,2026-12-15,https://apps.apple.com/us/app/otter-transcribe-voice-notes/id1276437113
+kartra,Kartra (Essentials),plan,5900,62400,2026-12-15,https://kartra.com/plans-and-pricing/
+alitu,Alitu (Podcast Maker),plan,3800,38000,2026-12-15,https://help.alitu.com/en/articles/5573696-free-trial-and-subscription-plans
 foxit,Foxit PDF Editor,seat,1699,12999,2026-12-14,https://www.foxit.com/pdf-editor/pricing/
-geoecho,GeoEcho,plan,2900,27600,2026-12-14,https://geoecho.ai/pricing
-laxis,Laxis,plan,1599,11988,2026-12-14,https://help.laxis.com/billing/
-copy-ai,Copy.ai,plan,2900,28800,2026-12-14,https://www.copy.ai/pricing
+geoecho,GeoEcho,plan,2900,27600,2026-12-15,https://geoecho.ai/pricing
+laxis,Laxis,plan,1599,11988,2026-12-15,https://help.laxis.com/billing/
+copy-ai,Copy.ai,plan,2900,28800,2026-12-15,https://www.copy.ai/pricing
+ideogram,Ideogram (Plus),plan,2000,18000,2026-12-15,https://docs.ideogram.ai/plans-and-billing/available-plans
 learnworlds,LearnWorlds,plan,4900,52800,2026-12-14,https://www.learnworlds.com/compare/learnworlds-vs-learndash/
-smallpdf,Smallpdf,plan,1500,12000,2026-12-14,https://smallpdf.com/pricing
-sunsama,Sunsama,seat,2200,20400,2026-12-14,https://help.sunsama.com/docs/billing/overview/
-synthesia,Synthesia,plan,1900,16800,2026-12-14,https://www.synthesia.io/pricing
-alura,Alura,plan,1199,9588,2026-12-14,https://www.alura.io/pricing
-socialecho,SocialEcho,plan,1875,18000,2026-12-14,https://www.socialecho.net/pricing
-claude,Claude,plan,2000,20000,2026-12-14,https://claude.com/pricing
-perplexity,Perplexity,plan,2000,20000,2026-12-14,https://www.perplexity.ai/hub
-sale-samurai,Sale Samurai,plan,1999,19990,2026-12-14,https://salesamurai.io/
-housecanary,HouseCanary,plan,1900,19000,2026-12-14,https://www.housecanary.com/pricing
-fomrix,Fomrix,plan,1299,11999,2026-12-14,https://fomrix.com/pricing
-auphonic,Auphonic,plan,1300,13200,2026-12-14,https://auphonic.com/pricing
-picontap,PicOnTap,plan,680,6000,2026-12-14,https://picontap.com/pricing
-geardex,GearDex,plan,400,3900,2026-12-14,https://www.geardex.app/pricing
-erank,eRank,plan,599,6599,2026-12-14,https://erank.com/plans
+riverside,Riverside (Pro),plan,2900,28800,2026-12-15,https://riverside.fm/pricing
+sunsama,Sunsama,seat,2200,20400,2026-12-15,https://help.sunsama.com/docs/billing/overview/
+supergrok,SuperGrok (X Premium),plan,3000,30000,2026-12-15,https://docs.x.ai/x-subscription/pricing
+synthesia,Synthesia,plan,1900,16800,2026-12-15,https://www.synthesia.io/pricing
+sanebox,SaneBox (Snack),plan,949,6500,2026-12-15,https://www.sanebox.com/pricing
+alura,Alura,plan,1199,9588,2026-12-15,https://www.alura.io/pricing
+notion-ai,Notion AI (Business),seat,2400,24000,2026-12-15,https://www.notion.com/pricing
+socialecho,SocialEcho,plan,1875,18000,2026-12-15,https://www.socialecho.net/pricing
+claude,Claude,plan,2000,20000,2026-12-15,https://claude.com/pricing
+perplexity,Perplexity,plan,2000,20000,2026-12-15,https://www.perplexity.ai/hub
+sale-samurai,Sale Samurai,plan,1999,19990,2026-12-15,https://salesamurai.io/
+housecanary,HouseCanary,plan,1900,19000,2026-12-15,https://www.housecanary.com/pricing
+fomrix,Fomrix,plan,1299,11999,2026-12-15,https://fomrix.com/pricing
+ai-video-dubbing,AI Video Dubbing (Starter),plan,990,8400,2026-12-15,https://webdubbing.io/
+midjourney,Midjourney (Basic),plan,1000,9600,2026-12-15,https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans
+picontap,PicOnTap,plan,680,6000,2026-12-15,https://picontap.com/pricing
+grok,Grok (X Plus),plan,800,8000,2026-12-15,https://docs.x.ai/x-subscription/pricing
+brevo,Brevo (Starter),plan,900,9700,2026-12-15,https://www.brevo.com/pricing
+geardex,GearDex,plan,400,3900,2026-12-15,https://www.geardex.app/pricing
+erank,eRank,plan,599,6599,2026-12-15,https://erank.com/plans

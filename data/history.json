@@ -36,6 +36,12 @@
     "new_monthly_usd_cents": 900
   },
   {
+    "slug": "chatgpt",
+    "recorded": "2026-12-15",
+    "previous_monthly_usd_cents": 2000,
+    "new_monthly_usd_cents": 800
+  },
+  {
     "slug": "dall-e",
     "recorded": "2026-12-12",
     "previous_monthly_usd_cents": 2000,

@@ -60,7 +60,7 @@
     "name": "Alitu",
     "model": "paid",
     "listed_price": "$38/mo",
-    "vendor_url": "https://alitu.com/pricing",
+    "vendor_url": "https://help.alitu.com/en/articles/5573696-free-trial-and-subscription-plans",
     "review_url": "https://bestaipacks.com/tool/alitu-review"
   },
   {
@@ -355,8 +355,8 @@
     "slug": "grammarly",
     "name": "Grammarly",
     "model": "freemium",
-    "listed_price": "$12/mo (billed annually)",
-    "vendor_url": "https://www.grammarly.com/pricing",
+    "listed_price": "$30/user/mo ($12/user/mo billed annually)",
+    "vendor_url": "https://support.grammarly.com/hc/en-us/articles/115000090011-How-much-does-Grammarly-Pro-cost",
     "review_url": "https://bestaipacks.com/tool/grammarly-review"
   },
   {
@@ -364,7 +364,7 @@
     "name": "Grok",
     "model": "freemium",
     "listed_price": "$8/mo",
-    "vendor_url": "https://grok.com/pricing",
+    "vendor_url": "https://docs.x.ai/x-subscription/pricing",
     "review_url": "https://bestaipacks.com/tool/grok-review"
   },
   {
@@ -483,7 +483,7 @@
     "slug": "lindy",
     "name": "Lindy",
     "model": "freemium",
-    "listed_price": "$49.99/user/mo",
+    "listed_price": "$29.99/user/mo",
     "vendor_url": "https://www.lindy.ai/pricing",
     "review_url": "https://bestaipacks.com/tool/lindy-review"
   },
@@ -739,7 +739,7 @@
     "slug": "riverside",
     "name": "Riverside",
     "model": "trial",
-    "listed_price": "$35/mo ($24/mo billed annually)",
+    "listed_price": "$29/mo ($24/mo billed annually)",
     "vendor_url": "https://riverside.fm/pricing",
     "review_url": "https://bestaipacks.com/tool/riverside-review"
   },
@@ -787,7 +787,7 @@
     "slug": "smallpdf",
     "name": "Smallpdf",
     "model": "freemium",
-    "listed_price": "$15/mo ($10/mo billed annually)",
+    "listed_price": "Check current Pro pricing",
     "vendor_url": "https://smallpdf.com/pricing",
     "review_url": "https://bestaipacks.com/tool/smallpdf-review"
   },
@@ -836,7 +836,7 @@
     "name": "SuperGrok",
     "model": "paid",
     "listed_price": "$30/mo",
-    "vendor_url": "https://x.ai/pricing",
+    "vendor_url": "https://docs.x.ai/x-subscription/pricing",
     "review_url": "https://bestaipacks.com/tool/supergrok-review"
   },
   {
