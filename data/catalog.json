@@ -315,7 +315,7 @@
     "slug": "gamma",
     "name": "Gamma",
     "model": "freemium",
-    "listed_price": "$10/mo",
+    "listed_price": "$9/mo (billed annually)",
     "vendor_url": "https://gamma.app/pricing",
     "review_url": "https://bestaipacks.com/tool/gamma-review"
   },
@@ -410,7 +410,7 @@
   {
     "slug": "ideogram",
     "name": "Ideogram",
-    "model": "freemium",
+    "model": "paid",
     "listed_price": "$20/mo",
     "vendor_url": "https://docs.ideogram.ai/plans-and-billing/available-plans",
     "review_url": "https://bestaipacks.com/tool/ideogram-review"
@@ -483,7 +483,7 @@
     "slug": "lindy",
     "name": "Lindy",
     "model": "freemium",
-    "listed_price": "$29.99/user/mo",
+    "listed_price": "$49.99/user/mo",
     "vendor_url": "https://www.lindy.ai/pricing",
     "review_url": "https://bestaipacks.com/tool/lindy-review"
   },
@@ -574,6 +574,14 @@
     "listed_price": "$12/seat/mo ($9/seat/mo billed annually)",
     "vendor_url": "https://monday.com/pricing",
     "review_url": "https://bestaipacks.com/tool/monday-review"
+  },
+  {
+    "slug": "more-good-reviews",
+    "name": "More Good Reviews",
+    "model": "paid",
+    "listed_price": "$59/mo ($49/mo billed annually)",
+    "vendor_url": "https://moregoodreviews.com",
+    "review_url": "https://bestaipacks.com/tool/more-good-reviews-review"
   },
   {
     "slug": "motion",
@@ -699,7 +707,7 @@
     "slug": "reclaim",
     "name": "Reclaim.ai",
     "model": "freemium",
-    "listed_price": "$12/mo ($10/mo if paid annually)",
+    "listed_price": "$12/seat/mo ($10/seat/mo billed annually)",
     "vendor_url": "https://reclaim.ai/pricing",
     "review_url": "https://bestaipacks.com/tool/reclaim-review"
   },
@@ -806,6 +814,14 @@
     "listed_price": "$18.75/mo ($15/mo billed annually)",
     "vendor_url": "https://www.socialecho.net/pricing",
     "review_url": "https://bestaipacks.com/tool/socialecho-review"
+  },
+  {
+    "slug": "softsync-ai",
+    "name": "SoftSync AI",
+    "model": "paid",
+    "listed_price": "$39/mo ($29/mo billed annually)",
+    "vendor_url": "https://softsync.ai",
+    "review_url": "https://bestaipacks.com/tool/softsync-ai-review"
   },
   {
     "slug": "stable-diffusion",
