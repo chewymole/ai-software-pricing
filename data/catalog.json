@@ -424,6 +424,14 @@
     "review_url": "https://bestaipacks.com/tool/imagen-review"
   },
   {
+    "slug": "inkspo",
+    "name": "Inkspo",
+    "model": "freemium",
+    "listed_price": "$4.99 one-time",
+    "vendor_url": "https://inkspo.ai",
+    "review_url": "https://bestaipacks.com/tool/inkspo-review"
+  },
+  {
     "slug": "jasper",
     "name": "Jasper",
     "model": "trial",
@@ -454,6 +462,14 @@
     "listed_price": "$15/user/mo ($12/user/mo billed annually)",
     "vendor_url": "https://krispcall.com/pricing",
     "review_url": "https://bestaipacks.com/tool/krispcall-review"
+  },
+  {
+    "slug": "lastbrowser",
+    "name": "LastBrowser",
+    "model": "freemium",
+    "listed_price": null,
+    "vendor_url": "https://lastbrowser.com",
+    "review_url": "https://bestaipacks.com/tool/lastbrowser-review"
   },
   {
     "slug": "laxis",
